@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Safee Imran — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">Safee Imran</h1>
+      <nav class="nav">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" aria-label="Toggle theme">Dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <div class="greeting" id="greeting">Hello!</div>
+      <p class="tagline">A simple, clean portfolio showcasing web &amp; programming work.</p>
+    </section>
+
+    <section id="about" class="container about">
+      <h2>About</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Hi — I'm <strong>Safee Imran</strong>. I'm a student and hobbyist developer who enjoys working on small web apps, electronics and algorithmic problems. I like clean, readable code and simple interfaces.</p>
+          <p>Currently learning: web development, microcontrollers, and data visualization.</p>
+        </div>
+        <div class="about-image">
+          <svg width="160" height="160" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="avatar">
+            <rect width="160" height="160" rx="12" fill="#e9eef6"/>
+            <circle cx="80" cy="60" r="32" fill="#c3d2ef"/>
+            <rect x="36" y="100" width="88" height="36" rx="6" fill="#c3d2ef"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="container skills">
+      <h2>Skills</h2>
+      <ul class="skill-list">
+        <li>
+          <div class="skill-label">HTML &amp; CSS</div>
+          <div class="skill-bar" data-level="90"><div class="skill-fill" style="width:0%"></div></div>
+        </li>
+        <li>
+          <div class="skill-label">JavaScript</div>
+          <div class="skill-bar" data-level="80"><div class="skill-fill" style="width:0%"></div></div>
+        </li>
+        <li>
+          <div class="skill-label">Python</div>
+          <div class="skill-bar" data-level="70"><div class="skill-fill" style="width:0%"></div></div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="projects" class="container projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card" data-project-id="1">
+          <h3>Weather Notifier</h3>
+          <p class="proj-desc">A small web app that shows local weather and sends alerts.</p>
+          <button class="proj-more">More</button>
+        </article>
+
+        <article class="project-card" data-project-id="2">
+          <h3>Servo Controller</h3>
+          <p class="proj-desc">An Arduino+Python project to control servos from a web UI.</p>
+          <button class="proj-more">More</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Contact</h2>
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <div class="form-actions">
+          <button type="submit">Send</button>
+          <span id="form-status" role="status" aria-live="polite"></span>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <div id="project-modal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close">✕</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer container">
+    <small>&copy; All rights reserved.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
